@@ -83,11 +83,11 @@
     "id": "M9",
     "difficulty": "medium",
     "text": "A moon base has 18 robots. Two go offline. How many stay online?",
-    "answer": 18,
+    "answer": 16,
     "operation": [
-      "a"
+      "s"
     ],
-    "solution": "18"
+    "solution": "18 - 2"
   },
   {
     "id": "M10",
@@ -253,11 +253,11 @@
     "id": "M26",
     "difficulty": "medium",
     "text": "A racetrack has 17 cars. Three stop racing. How many cars still race?",
-    "answer": 17,
+    "answer": 14,
     "operation": [
-      "a"
+      "s"
     ],
-    "solution": "17"
+    "solution": "17 - 3"
   },
   {
     "id": "M27",
@@ -273,11 +273,11 @@
     "id": "M28",
     "difficulty": "medium",
     "text": "A garage has 18 cars. Four drive away. How many remain?",
-    "answer": 18,
+    "answer": 14,
     "operation": [
-      "a"
+      "s"
     ],
-    "solution": "18"
+    "solution": "18 - 4"
   },
   {
     "id": "M29",
@@ -313,11 +313,11 @@
     "id": "M32",
     "difficulty": "medium",
     "text": "Charmander sees 15 small rocks. Four roll away. How many remain?",
-    "answer": 15,
+    "answer": 11,
     "operation": [
-      "a"
+      "s"
     ],
-    "solution": "15"
+    "solution": "15 - 4"
   },
   {
     "id": "M33",
@@ -413,11 +413,11 @@
     "id": "M42",
     "difficulty": "medium",
     "text": "Numberblock Eight splits off 3 blocks. How many blocks remain?",
-    "answer": 3,
+    "answer": 5,
     "operation": [
-      "a"
+      "s"
     ],
-    "solution": "3"
+    "solution": "8 - 3"
   },
   {
     "id": "M43",
@@ -433,11 +433,11 @@
     "id": "M44",
     "difficulty": "medium",
     "text": "Numberblock Ten gets 5 balloons but gives away 3. How many balloons remain?",
-    "answer": 8,
+    "answer": 2,
     "operation": [
-      "a"
+      "s"
     ],
-    "solution": "5 + 3"
+    "solution": "5 - 3"
   },
   {
     "id": "M45",
@@ -473,11 +473,11 @@
     "id": "M48",
     "difficulty": "medium",
     "text": "A duck swims with 16 ducklings. Four swim away. How many stay?",
-    "answer": 16,
+    "answer": 12,
     "operation": [
-      "a"
+      "s"
     ],
-    "solution": "16"
+    "solution": "16 - 4"
   },
   {
     "id": "M49",
@@ -503,11 +503,11 @@
     "id": "M51",
     "difficulty": "medium",
     "text": "A rocket has 14 astronauts. Three leave for a moonwalk. How many stay onboard?",
-    "answer": 14,
+    "answer": 11,
     "operation": [
-      "a"
+      "s"
     ],
-    "solution": "14"
+    "solution": "14 - 3"
   },
   {
     "id": "M52",
@@ -533,11 +533,11 @@
     "id": "M54",
     "difficulty": "medium",
     "text": "A moon base has 20 robots. Five go offline. How many remain online?",
-    "answer": 20,
+    "answer": 15,
     "operation": [
-      "a"
+      "s"
     ],
-    "solution": "20"
+    "solution": "20 - 5"
   },
   {
     "id": "M55",
@@ -893,11 +893,11 @@
     "id": "Q39",
     "difficulty": "medium",
     "text": "A child checks out 12 books, reads 5, and returns 4. How many books still with them?",
-    "answer": 7,
+    "answer": 8,
     "operation": [
       "s"
     ],
-    "solution": "12 - 5"
+    "solution": "12 - 4"
   },
   {
     "id": "Q40",
@@ -1245,7 +1245,7 @@
   {
     "id": "MS32",
     "difficulty": "medium",
-    "text": "Abigail planted 6 seeds, then 5 more, but 3 didn\u2019t sprout. How many sprouted?",
+    "text": "Abigail planted 6 seeds, then 5 more, but 3 didn’t sprout. How many sprouted?",
     "answer": 8,
     "operation": [
       "a",
@@ -1837,11 +1837,12 @@
     "id": "MS91",
     "difficulty": "medium",
     "text": "Caroline ate 3 candies from her bag of 11, then got 4 more candies. How many candies now?",
-    "answer": 18,
+    "answer": 12,
     "operation": [
+      "s",
       "a"
     ],
-    "solution": "3 + 11 + 4"
+    "solution": "11 - 3 + 4"
   },
   {
     "id": "MS92",
