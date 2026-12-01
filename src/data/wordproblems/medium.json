@@ -1940,5 +1940,1187 @@
       "s"
     ],
     "solution": "9 - 3 + 5"
+  },
+  {
+    "id": "M71",
+    "difficulty": "medium",
+    "text": "A bakery makes 48 blueberry muffins and 36 banana muffins. Customers buy 52 muffins before noon. How many muffins are left?",
+    "answer": 32,
+    "operation": [
+      "a",
+      "s"
+    ],
+    "solution": "48 + 36 - 52"
+  },
+  {
+    "id": "M72",
+    "difficulty": "medium",
+    "text": "Mia wants to read 90 pages of her adventure book. She reads 34 pages on Saturday and 28 pages on Sunday. How many pages does she still have left to read?",
+    "answer": 28,
+    "operation": [
+      "s",
+      "s"
+    ],
+    "solution": "90 - 34 - 28"
+  },
+  {
+    "id": "M73",
+    "difficulty": "medium",
+    "text": "A toy store has 75 plush puppies. They sell 29 in the morning and receive a delivery of 38 more in the afternoon. How many plush puppies are in the store now?",
+    "answer": 84,
+    "operation": [
+      "s",
+      "a"
+    ],
+    "solution": "75 - 29 + 38"
+  },
+  {
+    "id": "M74",
+    "difficulty": "medium",
+    "text": "Three second-grade classes collect cans for a food drive. Room A collects 27 cans, Room B collects 35 cans, and Room C collects 29 cans. How many cans did they collect in total?",
+    "answer": 91,
+    "operation": [
+      "a",
+      "a"
+    ],
+    "solution": "27 + 35 + 29"
+  },
+  {
+    "id": "M75",
+    "difficulty": "medium",
+    "text": "A giant puzzle has 95 pieces. Noah connects 38 pieces before dinner and 29 pieces after dinner. How many pieces are still loose?",
+    "answer": 28,
+    "operation": [
+      "s",
+      "s"
+    ],
+    "solution": "95 - 38 - 29"
+  },
+  {
+    "id": "M76",
+    "difficulty": "medium",
+    "text": "At the park, 42 kids play on the swings and 37 kids play on the slides. If 19 of those kids are wearing red hats, how many kids are playing on the swings and slides?",
+    "answer": 79,
+    "operation": [
+      "a"
+    ],
+    "solution": "42 + 37"
+  },
+  {
+    "id": "M77",
+    "difficulty": "medium",
+    "text": "A squirrel gathers 54 acorns in the morning and 28 acorns in the afternoon. On the way back, it drops 17 acorns. How many acorns does it bring to its nest?",
+    "answer": 65,
+    "operation": [
+      "a",
+      "s"
+    ],
+    "solution": "54 + 28 - 17"
+  },
+  {
+    "id": "M78",
+    "difficulty": "medium",
+    "text": "An arcade player starts with 84 tickets. She spends 36 tickets on a bouncy ball and 29 tickets on a sticker pack. How many tickets does she have left?",
+    "answer": 19,
+    "operation": [
+      "s",
+      "s"
+    ],
+    "solution": "84 - 36 - 29"
+  },
+  {
+    "id": "M79",
+    "difficulty": "medium",
+    "text": "A soccer coach brings 62 water bottles to practice. Players drink 28 bottles in the first half and 19 bottles in the second half. How many water bottles remain?",
+    "answer": 15,
+    "operation": [
+      "s",
+      "s"
+    ],
+    "solution": "62 - 28 - 19"
+  },
+  {
+    "id": "M80",
+    "difficulty": "medium",
+    "text": "A space rover collects 46 moon rocks and 39 dust samples. It sends 27 of those items back to Earth. How many items does the rover still have?",
+    "answer": 58,
+    "operation": [
+      "a",
+      "s"
+    ],
+    "solution": "46 + 39 - 27"
+  },
+  {
+    "id": "M81",
+    "difficulty": "medium",
+    "text": "Leo has 68 trading cards. He trades away 24 cards to his friend and then buys a new pack of 18 cards. How many trading cards does Leo have now?",
+    "answer": 62,
+    "operation": [
+      "s",
+      "a"
+    ],
+    "solution": "68 - 24 + 18"
+  },
+  {
+    "id": "M82",
+    "difficulty": "medium",
+    "text": "A school bus carries 53 students. At the first stop, 19 students get off and 14 new students get on. How many students are on the bus now?",
+    "answer": 48,
+    "operation": [
+      "s",
+      "a"
+    ],
+    "solution": "53 - 19 + 14"
+  },
+  {
+    "id": "M83",
+    "difficulty": "medium",
+    "text": "A 8-year-old swimmer wants to swim 80 laps this week. She swims 26 laps on Monday and 31 laps on Wednesday. How many more laps does she need to reach her goal?",
+    "answer": 23,
+    "operation": [
+      "s",
+      "s"
+    ],
+    "solution": "80 - 26 - 31"
+  },
+  {
+    "id": "M84",
+    "difficulty": "medium",
+    "text": "A farmer picks 34 red apples, 29 green apples, and 25 yellow apples. How many apples did the farmer pick altogether?",
+    "answer": 88,
+    "operation": [
+      "a",
+      "a"
+    ],
+    "solution": "34 + 29 + 25"
+  },
+  {
+    "id": "M85",
+    "difficulty": "medium",
+    "text": "A video game hero has 92 health points. A slime takes away 27 points and a bat takes away 18 points. How many health points does the hero have left?",
+    "answer": 47,
+    "operation": [
+      "s",
+      "s"
+    ],
+    "solution": "92 - 27 - 18"
+  },
+  {
+    "id": "M86",
+    "difficulty": "medium",
+    "text": "A zoo has 58 birds. Keepers move 16 birds to a bigger cage inside the same zoo and bring in 24 new birds. How many birds are at the zoo now?",
+    "answer": 82,
+    "operation": [
+      "a"
+    ],
+    "solution": "58 + 24"
+  },
+  {
+    "id": "M87",
+    "difficulty": "medium",
+    "text": "Emma scores 47 points in her first bowling game and 38 points in her second game. Her brother scores 69 points total. How many more points did Emma score than her brother?",
+    "answer": 16,
+    "operation": [
+      "a",
+      "s"
+    ],
+    "solution": "47 + 38 - 69"
+  },
+  {
+    "id": "M88",
+    "difficulty": "medium",
+    "text": "A library shelf holds 86 comic books. Students borrow 39 comic books on Tuesday and return 25 comic books on Wednesday. How many comic books are on the shelf now?",
+    "answer": 72,
+    "operation": [
+      "s",
+      "a"
+    ],
+    "solution": "86 - 39 + 25"
+  },
+  {
+    "id": "M89",
+    "difficulty": "medium",
+    "text": "A craft box has 45 red beads and 38 blue beads. Ava uses 54 beads to make a bracelet. How many beads are left in the box?",
+    "answer": 29,
+    "operation": [
+      "a",
+      "s"
+    ],
+    "solution": "45 + 38 - 54"
+  },
+  {
+    "id": "M90",
+    "difficulty": "medium",
+    "text": "A kite festival flies 28 dragon kites, 34 star kites, and 19 bird kites. How many kites are flying in the sky altogether?",
+    "answer": 81,
+    "operation": [
+      "a",
+      "a"
+    ],
+    "solution": "28 + 34 + 19"
+  },
+  {
+    "id": "M91",
+    "difficulty": "medium",
+    "text": "A gardener plants 74 flower bulbs. Squirrels dig up 26 bulbs, so the gardener plants 19 more. How many bulbs are planted now?",
+    "answer": 67,
+    "operation": [
+      "s",
+      "a"
+    ],
+    "solution": "74 - 26 + 19"
+  },
+  {
+    "id": "M92",
+    "difficulty": "medium",
+    "text": "A pet shop has 64 goldfish. They sell 27 in the morning and 18 in the afternoon. How many goldfish are left at closing time?",
+    "answer": 19,
+    "operation": [
+      "s",
+      "s"
+    ],
+    "solution": "64 - 27 - 18"
+  },
+  {
+    "id": "M93",
+    "difficulty": "medium",
+    "text": "A train leaves the station with 88 passengers. At the first stop, 35 people get off and 22 people get on. How many passengers are on the train now?",
+    "answer": 75,
+    "operation": [
+      "s",
+      "a"
+    ],
+    "solution": "88 - 35 + 22"
+  },
+  {
+    "id": "M94",
+    "difficulty": "medium",
+    "text": "A LEGO builder has 96 bricks. She uses 42 bricks for a bridge and 37 bricks for a truck. How many bricks are left over?",
+    "answer": 17,
+    "operation": [
+      "s",
+      "s"
+    ],
+    "solution": "96 - 42 - 37"
+  },
+  {
+    "id": "M95",
+    "difficulty": "medium",
+    "text": "A fruit stand starts with 49 oranges and 37 peaches. Shoppers buy 48 pieces of fruit. How many pieces of fruit are left?",
+    "answer": 38,
+    "operation": [
+      "a",
+      "s"
+    ],
+    "solution": "49 + 37 - 48"
+  },
+  {
+    "id": "M96",
+    "difficulty": "medium",
+    "text": "A museum displays 72 dinosaur fossils. It lends 25 fossils to a school and adds 19 newly found fossils. How many fossils are on display now?",
+    "answer": 66,
+    "operation": [
+      "s",
+      "a"
+    ],
+    "solution": "72 - 25 + 19"
+  },
+  {
+    "id": "M97",
+    "difficulty": "medium",
+    "text": "A sticker book has 90 spots. Zoe fills 33 spots with animals and 28 spots with planets. How many empty spots are left?",
+    "answer": 29,
+    "operation": [
+      "s",
+      "s"
+    ],
+    "solution": "90 - 33 - 28"
+  },
+  {
+    "id": "M98",
+    "difficulty": "medium",
+    "text": "A hockey team scores 24 goals in October, 31 goals in November, and 28 goals in December. How many goals did they score in those three months?",
+    "answer": 83,
+    "operation": [
+      "a",
+      "a"
+    ],
+    "solution": "24 + 31 + 28"
+  },
+  {
+    "id": "M99",
+    "difficulty": "medium",
+    "text": "A boy collects 57 seashells at the beach. He gives 19 to his sister and finds 16 more by the rocks. How many seashells does he have now?",
+    "answer": 54,
+    "operation": [
+      "s",
+      "a"
+    ],
+    "solution": "57 - 19 + 16"
+  },
+  {
+    "id": "M100",
+    "difficulty": "medium",
+    "text": "A snowcone stand starts with 85 paper cups. They use 38 cups before lunch and 29 cups after lunch. How many cups remain?",
+    "answer": 18,
+    "operation": [
+      "s",
+      "s"
+    ],
+    "solution": "85 - 38 - 29"
+  },
+  {
+    "id": "M101",
+    "difficulty": "medium",
+    "text": "A dog park has 36 big dogs and 28 small dogs. If 17 dogs leave to go home, how many dogs are still at the park?",
+    "answer": 47,
+    "operation": [
+      "a",
+      "s"
+    ],
+    "solution": "36 + 28 - 17"
+  },
+  {
+    "id": "M102",
+    "difficulty": "medium",
+    "text": "A baker frosts 65 cupcakes. Kids eat 28 cupcakes at a party, and the baker frosts 19 more. How many frosted cupcakes are there now?",
+    "answer": 56,
+    "operation": [
+      "s",
+      "a"
+    ],
+    "solution": "65 - 28 + 19"
+  },
+  {
+    "id": "M103",
+    "difficulty": "medium",
+    "text": "A birdwatcher counts 29 robins, 33 sparrows, and 24 blue jays. How many birds did she see altogether?",
+    "answer": 86,
+    "operation": [
+      "a",
+      "a"
+    ],
+    "solution": "29 + 33 + 24"
+  },
+  {
+    "id": "M104",
+    "difficulty": "medium",
+    "text": "A pumpkin patch has 94 pumpkins. Families pick 37 on Saturday and 28 on Sunday. How many pumpkins are still in the patch?",
+    "answer": 29,
+    "operation": [
+      "s",
+      "s"
+    ],
+    "solution": "94 - 37 - 28"
+  },
+  {
+    "id": "M105",
+    "difficulty": "medium",
+    "text": "A kid earns 45 coins on his first quest and 39 coins on his second quest. He spends 56 coins on a helmet. How many coins does he have left?",
+    "answer": 28,
+    "operation": [
+      "a",
+      "s"
+    ],
+    "solution": "45 + 39 - 56"
+  },
+  {
+    "id": "M106",
+    "difficulty": "medium",
+    "text": "A puppy shelter has 32 bags of dog food. Volunteers bring 24 bags on Monday and 19 bags on Tuesday. The puppies eat 28 bags that week. How many bags are left?",
+    "answer": 47,
+    "operation": [
+      "a",
+      "a",
+      "s"
+    ],
+    "solution": "32 + 24 + 19 - 28"
+  },
+  {
+    "id": "M107",
+    "difficulty": "medium",
+    "text": "A space station tracks 76 satellites. 18 drift out of sight, 25 new ones appear, and 19 more drift out of sight. How many satellites are visible now?",
+    "answer": 64,
+    "operation": [
+      "s",
+      "a",
+      "s"
+    ],
+    "solution": "76 - 18 + 25 - 19"
+  },
+  {
+    "id": "M108",
+    "difficulty": "medium",
+    "text": "Four classes collect pinecones for a craft project. They collect 18, 24, 21, and 19 pinecones. How many pinecones do they have in all?",
+    "answer": 82,
+    "operation": [
+      "a",
+      "a",
+      "a"
+    ],
+    "solution": "18 + 24 + 21 + 19"
+  },
+  {
+    "id": "M109",
+    "difficulty": "medium",
+    "text": "A jigsaw puzzle has 98 pieces. Owen places 24 pieces on Friday, 29 on Saturday, and 26 on Sunday. How many pieces are still left?",
+    "answer": 19,
+    "operation": [
+      "s",
+      "s",
+      "s"
+    ],
+    "solution": "98 - 24 - 29 - 26"
+  },
+  {
+    "id": "M110",
+    "difficulty": "medium",
+    "text": "A basketball camp has 64 basketballs. 19 roll into the bushes, 15 are borrowed by another gym, and the coach brings 22 new balls. How many basketballs are on the court now?",
+    "answer": 52,
+    "operation": [
+      "s",
+      "s",
+      "a"
+    ],
+    "solution": "64 - 19 - 15 + 22"
+  },
+  {
+    "id": "M111",
+    "difficulty": "medium",
+    "text": "A movie theater sells 26 tickets for the morning show, 34 for the afternoon show, and 29 for the evening show. If 14 people return their tickets, how many tickets stay sold?",
+    "answer": 75,
+    "operation": [
+      "a",
+      "a",
+      "s"
+    ],
+    "solution": "26 + 34 + 29 - 14"
+  },
+  {
+    "id": "M112",
+    "difficulty": "medium",
+    "text": "A pet store has 52 hamsters. They sell 17 on Friday, receive 24 new hamsters on Saturday, and sell 19 on Sunday. How many hamsters are in the store now?",
+    "answer": 40,
+    "operation": [
+      "s",
+      "a",
+      "s"
+    ],
+    "solution": "52 - 17 + 24 - 19"
+  },
+  {
+    "id": "M113",
+    "difficulty": "medium",
+    "text": "A robotics club wants to save 95 dollars. They earn 28 dollars from a bake sale, 24 dollars from a car wash, and 19 dollars from recycling. How many more dollars do they need?",
+    "answer": 24,
+    "operation": [
+      "s",
+      "s",
+      "s"
+    ],
+    "solution": "95 - 28 - 24 - 19"
+  },
+  {
+    "id": "M114",
+    "difficulty": "medium",
+    "text": "A girl collects 35 smooth stones on Saturday and 28 on Sunday. She gives 16 to her friend and loses 12 on the trail. How many stones does she bring home?",
+    "answer": 35,
+    "operation": [
+      "a",
+      "s",
+      "s"
+    ],
+    "solution": "35 + 28 - 16 - 12"
+  },
+  {
+    "id": "M115",
+    "difficulty": "medium",
+    "text": "A pumpkin patch starts with 88 pumpkins. Visitors pick 27 in the morning and 25 in the afternoon. The farmer brings out 18 more pumpkins. How many pumpkins are there now?",
+    "answer": 54,
+    "operation": [
+      "s",
+      "s",
+      "a"
+    ],
+    "solution": "88 - 27 - 25 + 18"
+  },
+  {
+    "id": "M116",
+    "difficulty": "medium",
+    "text": "A tour bus starts with 24 riders. At the museum, 16 get on. At the aquarium, 18 get on and 13 get off. How many riders are on the bus now?",
+    "answer": 45,
+    "operation": [
+      "a",
+      "a",
+      "s"
+    ],
+    "solution": "24 + 16 + 18 - 13"
+  },
+  {
+    "id": "M117",
+    "difficulty": "medium",
+    "text": "An art room has 90 sheets of glitter paper. Students use 24 gold sheets, 19 silver sheets, and 23 blue sheets. How many sheets are left?",
+    "answer": 24,
+    "operation": [
+      "s",
+      "s",
+      "s"
+    ],
+    "solution": "90 - 24 - 19 - 23"
+  },
+  {
+    "id": "M118",
+    "difficulty": "medium",
+    "text": "Team Sharks scores 38 points in their first game and 29 points in their second game. Team Dolphins scores 27 points in their first game and 26 points in their second game. How many more total points did Team Sharks score?",
+    "answer": 14,
+    "operation": [
+      "a",
+      "s",
+      "s"
+    ],
+    "solution": "38 + 29 - 27 - 26"
+  },
+  {
+    "id": "M119",
+    "difficulty": "medium",
+    "text": "A holiday tree has 34 white lights, 28 red lights, and 25 green lights. If 16 bulbs stop working, how many lights are still shining?",
+    "answer": 71,
+    "operation": [
+      "a",
+      "a",
+      "s"
+    ],
+    "solution": "34 + 28 + 25 - 16"
+  },
+  {
+    "id": "M120",
+    "difficulty": "medium",
+    "text": "At the pond, Maya counts 22 ducks, 19 frogs, 16 turtles, and 14 dragonflies. How many animals did she count altogether?",
+    "answer": 71,
+    "operation": [
+      "a",
+      "a",
+      "a"
+    ],
+    "solution": "22 + 19 + 16 + 14"
+  },
+  {
+    "id": "M121",
+    "difficulty": "medium",
+    "text": "A skate park has 65 skaters at noon. 18 leave for lunch, 27 new skaters arrive, and 22 leave before dinner. How many skaters are left at dinner time?",
+    "answer": 52,
+    "operation": [
+      "s",
+      "a",
+      "s"
+    ],
+    "solution": "65 - 18 + 27 - 22"
+  },
+  {
+    "id": "M122",
+    "difficulty": "medium",
+    "text": "A comic collector has 56 comics. He buys 19 at a fair, gives 24 to his cousin, and buys 15 more at a shop. How many comics does he have now?",
+    "answer": 66,
+    "operation": [
+      "a",
+      "s",
+      "a"
+    ],
+    "solution": "56 + 19 - 24 + 15"
+  },
+  {
+    "id": "M123",
+    "difficulty": "medium",
+    "text": "A carnival booth starts with 96 stuffed prizes. Kids win 28 in the morning, 25 in the afternoon, and 24 in the evening. How many prizes are left?",
+    "answer": 19,
+    "operation": [
+      "s",
+      "s",
+      "s"
+    ],
+    "solution": "96 - 28 - 25 - 24"
+  },
+  {
+    "id": "M124",
+    "difficulty": "medium",
+    "text": "A donut shop makes 44 glazed donuts and 38 chocolate donuts. Customers buy 29 before breakfast and 26 at lunch. How many donuts are left?",
+    "answer": 27,
+    "operation": [
+      "a",
+      "s",
+      "s"
+    ],
+    "solution": "44 + 38 - 29 - 26"
+  },
+  {
+    "id": "M125",
+    "difficulty": "medium",
+    "text": "A park ranger spots 17 deer on Monday, 23 on Tuesday, 19 on Wednesday, and 26 on Thursday. How many deer sightings did she record over the four days?",
+    "answer": 85,
+    "operation": [
+      "a",
+      "a",
+      "a"
+    ],
+    "solution": "17 + 23 + 19 + 26"
+  },
+  {
+    "id": "M126",
+    "difficulty": "medium",
+    "text": "A player starts with 48 game gems. He earns 27 gems in the forest, spends 36 gems on boots, and finds 24 gems in a cave. How many gems does he have now?",
+    "answer": 63,
+    "operation": [
+      "a",
+      "s",
+      "a"
+    ],
+    "solution": "48 + 27 - 36 + 24"
+  },
+  {
+    "id": "M127",
+    "difficulty": "medium",
+    "text": "A flower shop has 72 tulips. They sell 29 in the morning, get 35 fresh tulips at noon, and sell 38 in the afternoon. How many tulips remain?",
+    "answer": 40,
+    "operation": [
+      "s",
+      "a",
+      "s"
+    ],
+    "solution": "72 - 29 + 35 - 38"
+  },
+  {
+    "id": "M128",
+    "difficulty": "medium",
+    "text": "A hiker plans a 94-mile trip. She hikes 26 miles in week one, 24 miles in week two, and 27 miles in week three. How many miles are left?",
+    "answer": 17,
+    "operation": [
+      "s",
+      "s",
+      "s"
+    ],
+    "solution": "94 - 26 - 24 - 27"
+  },
+  {
+    "id": "M129",
+    "difficulty": "medium",
+    "text": "A game store has 42 board games and 36 card games. They sell 24 games on Friday and 19 games on Saturday. How many games are still in stock?",
+    "answer": 35,
+    "operation": [
+      "a",
+      "s",
+      "s"
+    ],
+    "solution": "42 + 36 - 24 - 19"
+  },
+  {
+    "id": "M130",
+    "difficulty": "medium",
+    "text": "A 9-year-old boy has 45 marbles. He wins 18 on Monday, loses 14 on Tuesday, and wins 22 on Wednesday. How many marbles does he have now?",
+    "answer": 71,
+    "operation": [
+      "a",
+      "s",
+      "a"
+    ],
+    "solution": "45 + 18 - 14 + 22"
+  },
+  {
+    "id": "M131",
+    "difficulty": "medium",
+    "text": "A school auditorium has 96 seats in the front rows. 28 third-graders, 25 fourth-graders, and 21 teachers sit down. How many seats are still open?",
+    "answer": 22,
+    "operation": [
+      "s",
+      "s",
+      "s"
+    ],
+    "solution": "96 - 28 - 25 - 21"
+  },
+  {
+    "id": "M132",
+    "difficulty": "medium",
+    "text": "A chipmunk hides 34 nuts in September and 29 nuts in October. It eats 18 nuts in November and 19 nuts in December. How many nuts are still hidden?",
+    "answer": 26,
+    "operation": [
+      "a",
+      "s",
+      "s"
+    ],
+    "solution": "34 + 29 - 18 - 19"
+  },
+  {
+    "id": "M133",
+    "difficulty": "medium",
+    "text": "A classroom library has 82 books. Students check out 27 books, return 16 books, and then check out 24 more books. How many books are on the shelf now?",
+    "answer": 47,
+    "operation": [
+      "s",
+      "a",
+      "s"
+    ],
+    "solution": "82 - 27 + 16 - 24"
+  },
+  {
+    "id": "M134",
+    "difficulty": "medium",
+    "text": "Four friends pool their LEGO minifigures. Liam brings 23, Mia brings 19, Noah brings 26, and Chloe brings 18. How many minifigures do they have together?",
+    "answer": 86,
+    "operation": [
+      "a",
+      "a",
+      "a"
+    ],
+    "solution": "23 + 19 + 26 + 18"
+  },
+  {
+    "id": "M135",
+    "difficulty": "medium",
+    "text": "A farmer brings 85 peaches to the market. She sells 24 in the first hour, 28 in the second hour, and 19 in the third hour. How many peaches are left?",
+    "answer": 14,
+    "operation": [
+      "s",
+      "s",
+      "s"
+    ],
+    "solution": "85 - 24 - 28 - 19"
+  },
+  {
+    "id": "M136",
+    "difficulty": "medium",
+    "text": "A space rover picks up 28 rocks at the north ridge and 34 rocks at the south ridge. It drops 17 heavy rocks and leaves 15 at camp. How many rocks is it carrying now?",
+    "answer": 30,
+    "operation": [
+      "a",
+      "s",
+      "s"
+    ],
+    "solution": "28 + 34 - 17 - 15"
+  },
+  {
+    "id": "M137",
+    "difficulty": "medium",
+    "text": "An ice cream truck starts with 78 popsicles. They sell 29 at the pool, restock 36 popsicles, and sell 42 at the soccer field. How many popsicles are left?",
+    "answer": 43,
+    "operation": [
+      "s",
+      "a",
+      "s"
+    ],
+    "solution": "78 - 29 + 36 - 42"
+  },
+  {
+    "id": "M138",
+    "difficulty": "medium",
+    "text": "A baseball player practices batting. He hits 26 balls on Monday, misses 11, hits 29 balls on Tuesday, and hits 24 balls on Wednesday. How many total hits did he make?",
+    "answer": 79,
+    "operation": [
+      "a",
+      "a"
+    ],
+    "solution": "26 + 29 + 24"
+  },
+  {
+    "id": "M139",
+    "difficulty": "medium",
+    "text": "An aquarium has 54 clownfish. Keepers add 23 new fish, move 18 fish to another aquarium in a different town, and add 15 more. How many clownfish are in the tank now?",
+    "answer": 74,
+    "operation": [
+      "a",
+      "s",
+      "a"
+    ],
+    "solution": "54 + 23 - 18 + 15"
+  },
+  {
+    "id": "M140",
+    "difficulty": "medium",
+    "text": "A scout troop wants to sell 92 boxes of cookies. They sell 27 on Friday, 31 on Saturday, and 19 on Sunday. How many more boxes do they need to sell?",
+    "answer": 15,
+    "operation": [
+      "s",
+      "s",
+      "s"
+    ],
+    "solution": "92 - 27 - 31 - 19"
+  },
+  {
+    "id": "M141",
+    "difficulty": "medium",
+    "text": "A parking lot has 74 cars. 26 cars leave in the morning, 19 arrive at lunch, and 24 leave in the afternoon. How many cars are parked there now?",
+    "answer": 43,
+    "operation": [
+      "s",
+      "a",
+      "s"
+    ],
+    "solution": "74 - 26 + 19 - 24"
+  },
+  {
+    "id": "M142",
+    "difficulty": "medium",
+    "text": "A sticker album holds 88 stickers. Leo has 25 dinosaur stickers, 22 robot stickers, and 18 rocket stickers. How many empty spaces are left?",
+    "answer": 23,
+    "operation": [
+      "s",
+      "s",
+      "s"
+    ],
+    "solution": "88 - 25 - 22 - 18"
+  },
+  {
+    "id": "M143",
+    "difficulty": "medium",
+    "text": "A chef makes 36 cheese tacos and 32 bean tacos. Party guests eat 25 tacos in the first hour and 24 in the second hour. How many tacos remain?",
+    "answer": 19,
+    "operation": [
+      "a",
+      "s",
+      "s"
+    ],
+    "solution": "36 + 32 - 25 - 24"
+  },
+  {
+    "id": "M144",
+    "difficulty": "medium",
+    "text": "A bookshop has 84 mystery books. They sell 28 books, unpack 22 new mystery books, and sell 31 more. How many mystery books are left?",
+    "answer": 47,
+    "operation": [
+      "s",
+      "a",
+      "s"
+    ],
+    "solution": "84 - 28 + 22 - 31"
+  },
+  {
+    "id": "M145",
+    "difficulty": "medium",
+    "text": "A gardener harvests 24 carrots, 18 radishes, 27 beets, and 16 turnips. How many vegetables did she harvest in total?",
+    "answer": 85,
+    "operation": [
+      "a",
+      "a",
+      "a"
+    ],
+    "solution": "24 + 18 + 27 + 16"
+  },
+  {
+    "id": "M146",
+    "difficulty": "medium",
+    "text": "A kid starts a game with 55 gold stars. She earns 28 stars in the castle, spends 39 stars on a cape, and earns 24 more stars. How many stars does she have now?",
+    "answer": 68,
+    "operation": [
+      "a",
+      "s",
+      "a"
+    ],
+    "solution": "55 + 28 - 39 + 24"
+  },
+  {
+    "id": "M147",
+    "difficulty": "medium",
+    "text": "A puppet show sells 38 adult tickets and 46 kid tickets. Before the show, 12 adults and 15 kids cancel. How many people watch the show?",
+    "answer": 57,
+    "operation": [
+      "a",
+      "s",
+      "s"
+    ],
+    "solution": "38 + 46 - 12 - 15"
+  },
+  {
+    "id": "M148",
+    "difficulty": "medium",
+    "text": "A ferry starts with 68 riders. At the first dock, 23 get off and 17 get on. At the second dock, 25 get off. How many riders are still on the ferry?",
+    "answer": 37,
+    "operation": [
+      "s",
+      "a",
+      "s"
+    ],
+    "solution": "68 - 23 + 17 - 25"
+  },
+  {
+    "id": "M149",
+    "difficulty": "medium",
+    "text": "The Green Club recycles 43 bottles in week one and 39 bottles in week two. The Blue Club recycles 34 bottles in week one and 29 bottles in week two. How many more bottles did the Green Club recycle?",
+    "answer": 19,
+    "operation": [
+      "a",
+      "s",
+      "s"
+    ],
+    "solution": "43 + 39 - 34 - 29"
+  },
+  {
+    "id": "M150",
+    "difficulty": "medium",
+    "text": "A toy shop has 76 toy trains. They sell 24 on Monday, sell 19 on Tuesday, and receive 28 new trains on Wednesday. How many toy trains are in the shop now?",
+    "answer": 61,
+    "operation": [
+      "s",
+      "s",
+      "a"
+    ],
+    "solution": "76 - 24 - 19 + 28"
+  },
+  {
+    "id": "M151",
+    "difficulty": "medium",
+    "text": "A library counts kids at storytime for five days: 14 on Monday, 18 on Tuesday, 16 on Wednesday, 21 on Thursday, and 19 on Friday. How many kids attended all week?",
+    "answer": 88,
+    "operation": [
+      "a",
+      "a",
+      "a",
+      "a"
+    ],
+    "solution": "14 + 18 + 16 + 21 + 19"
+  },
+  {
+    "id": "M152",
+    "difficulty": "medium",
+    "text": "A teacher starts the month with 96 pencils. She hands out 18 in week one, 22 in week two, 19 in week three, and 17 in week four. How many pencils are left?",
+    "answer": 20,
+    "operation": [
+      "s",
+      "s",
+      "s",
+      "s"
+    ],
+    "solution": "96 - 18 - 22 - 19 - 17"
+  },
+  {
+    "id": "M153",
+    "difficulty": "medium",
+    "text": "A bird sanctuary has 48 owls. 12 fly away, 16 new owls arrive, 14 move to another rescue, and 11 baby owls hatch. How many owls are at the sanctuary now?",
+    "answer": 49,
+    "operation": [
+      "s",
+      "a",
+      "s",
+      "a"
+    ],
+    "solution": "48 - 12 + 16 - 14 + 11"
+  },
+  {
+    "id": "M154",
+    "difficulty": "medium",
+    "text": "A gamer scores 24 points in round one, 28 in round two, and 25 in round three. She loses 16 points to traps and 14 points to a monster. What is her final score?",
+    "answer": 47,
+    "operation": [
+      "a",
+      "a",
+      "s",
+      "s"
+    ],
+    "solution": "24 + 28 + 25 - 16 - 14"
+  },
+  {
+    "id": "M155",
+    "difficulty": "medium",
+    "text": "A baker makes 60 cookies. She sells 18 in the morning, bakes 24 more at noon, sells 29 in the afternoon, and gives 12 to her neighbor. How many cookies are left?",
+    "answer": 25,
+    "operation": [
+      "s",
+      "a",
+      "s",
+      "s"
+    ],
+    "solution": "60 - 18 + 24 - 29 - 12"
+  },
+  {
+    "id": "M156",
+    "difficulty": "medium",
+    "text": "A LEGO kit has 95 bricks. Sam uses 22 for the floor, 24 for the walls, 19 for the roof, and 16 for the fence. How many extra bricks remain?",
+    "answer": 14,
+    "operation": [
+      "s",
+      "s",
+      "s",
+      "s"
+    ],
+    "solution": "95 - 22 - 24 - 19 - 16"
+  },
+  {
+    "id": "M157",
+    "difficulty": "medium",
+    "text": "A farm picks 25 apples on Monday, 28 on Tuesday, and 24 on Wednesday. They sell 32 at the market and use 19 for apple pies. How many apples are left?",
+    "answer": 26,
+    "operation": [
+      "a",
+      "a",
+      "s",
+      "s"
+    ],
+    "solution": "25 + 28 + 24 - 32 - 19"
+  },
+  {
+    "id": "M158",
+    "difficulty": "medium",
+    "text": "A train starts with 52 passengers. At the first stop, 16 get off and 19 get on. At the second stop, 21 get off and 14 get on. How many passengers are on the train now?",
+    "answer": 48,
+    "operation": [
+      "s",
+      "a",
+      "s",
+      "a"
+    ],
+    "solution": "52 - 16 + 19 - 21 + 14"
+  },
+  {
+    "id": "M159",
+    "difficulty": "medium",
+    "text": "Five friends count their seashells. They have 15, 19, 14, 22, and 18 seashells. How many seashells do they have altogether?",
+    "answer": 88,
+    "operation": [
+      "a",
+      "a",
+      "a",
+      "a"
+    ],
+    "solution": "15 + 19 + 14 + 22 + 18"
+  },
+  {
+    "id": "M160",
+    "difficulty": "medium",
+    "text": "A comic shop starts with 84 comics. They sell 22 on Friday, sell 19 on Saturday, buy 25 back on Sunday, and sell 26 on Monday. How many comics are left?",
+    "answer": 42,
+    "operation": [
+      "s",
+      "s",
+      "a",
+      "s"
+    ],
+    "solution": "84 - 22 - 19 + 25 - 26"
+  },
+  {
+    "id": "M161",
+    "difficulty": "medium",
+    "text": "A kid wants to read 98 pages this week. She reads 18 on Monday, 21 on Tuesday, 19 on Wednesday, and 23 on Thursday. How many pages are left for Friday?",
+    "answer": 17,
+    "operation": [
+      "s",
+      "s",
+      "s",
+      "s"
+    ],
+    "solution": "98 - 18 - 21 - 19 - 23"
+  },
+  {
+    "id": "M162",
+    "difficulty": "medium",
+    "text": "A parade starts with 64 balloons. 15 float away, 22 new balloons are tied on, 18 pop, and 13 more are added at the end. How many balloons finish the parade?",
+    "answer": 66,
+    "operation": [
+      "s",
+      "a",
+      "s",
+      "a"
+    ],
+    "solution": "64 - 15 + 22 - 18 + 13"
+  },
+  {
+    "id": "M163",
+    "difficulty": "medium",
+    "text": "A bookstore unpacks 26 picture books, 24 animal books, and 22 space books. Customers buy 19 on Saturday and 23 on Sunday. How many new books remain?",
+    "answer": 30,
+    "operation": [
+      "a",
+      "a",
+      "s",
+      "s"
+    ],
+    "solution": "26 + 24 + 22 - 19 - 23"
+  },
+  {
+    "id": "M164",
+    "difficulty": "medium",
+    "text": "A rocket carries 90 fuel cells. It uses 21 during liftoff, 18 in orbit, 19 for landing, and 16 for the trip home. How many fuel cells are left?",
+    "answer": 16,
+    "operation": [
+      "s",
+      "s",
+      "s",
+      "s"
+    ],
+    "solution": "90 - 21 - 18 - 19 - 16"
+  },
+  {
+    "id": "M165",
+    "difficulty": "medium",
+    "text": "A sports shop has 55 soccer balls. They sell 19, receive 26 more, sell 24, and then receive 17 more. How many soccer balls are in the shop now?",
+    "answer": 55,
+    "operation": [
+      "s",
+      "a",
+      "s",
+      "a"
+    ],
+    "solution": "55 - 19 + 26 - 24 + 17"
+  },
+  {
+    "id": "M166",
+    "difficulty": "medium",
+    "text": "A squirrel collects 16 acorns on Monday, 19 on Tuesday, 14 on Wednesday, 21 on Thursday, and 15 on Friday. How many acorns did it collect all week?",
+    "answer": 85,
+    "operation": [
+      "a",
+      "a",
+      "a",
+      "a"
+    ],
+    "solution": "16 + 19 + 14 + 21 + 15"
+  },
+  {
+    "id": "M167",
+    "difficulty": "medium",
+    "text": "A pumpkin patch has 86 pumpkins. Families pick 21 on Saturday and 24 on Sunday. The farmer adds 18 fresh pumpkins, and a class picks 19 on Monday. How many pumpkins remain?",
+    "answer": 40,
+    "operation": [
+      "s",
+      "s",
+      "a",
+      "s"
+    ],
+    "solution": "86 - 21 - 24 + 18 - 19"
+  },
+  {
+    "id": "M168",
+    "difficulty": "medium",
+    "text": "A 7-year-old girl makes a bead necklace. She has 24 red beads, 22 blue beads, and 19 green beads. She uses 26 beads for a necklace and 18 for a bracelet. How many beads are left?",
+    "answer": 21,
+    "operation": [
+      "a",
+      "a",
+      "s",
+      "s"
+    ],
+    "solution": "24 + 22 + 19 - 26 - 18"
+  },
+  {
+    "id": "M169",
+    "difficulty": "medium",
+    "text": "A candy jar holds 92 lollipops. Kids take 19 cherry, 23 grape, 17 lemon, and 16 orange lollipops. How many lollipops are still in the jar?",
+    "answer": 17,
+    "operation": [
+      "s",
+      "s",
+      "s",
+      "s"
+    ],
+    "solution": "92 - 19 - 23 - 17 - 16"
+  },
+  {
+    "id": "M170",
+    "difficulty": "medium",
+    "text": "A summer camp starts with 80 s'mores kits. Campers use 19 on night one and 22 on night two. The camp leader buys 16 more kits, and campers use 21 on night three. How many kits remain?",
+    "answer": 34,
+    "operation": [
+      "s",
+      "s",
+      "a",
+      "s"
+    ],
+    "solution": "80 - 19 - 22 + 16 - 21"
   }
 ]
