@@ -242,7 +242,7 @@
   {
     "id": "H23",
     "difficulty": "hard",
-    "text": "A kid builds with 30 blocks, uses 12 on a castle, then adds 7 more blocks. How many blocks remain unused?",
+    "text": "A kid starts with 30 blocks, uses 12 on a castle, then gets 7 more blocks. How many blocks remain unused?",
     "answer": 25,
     "operation": [
       "s",
@@ -763,5 +763,1207 @@
       "a"
     ],
     "solution": "31 - 15 + 8"
+  },
+  {
+    "id": "H71",
+    "difficulty": "hard",
+    "text": "A library has 245 picture books. Students borrow 78 books on Monday and 54 books on Tuesday. How many picture books are left on the shelves?",
+    "answer": 113,
+    "operation": [
+      "s",
+      "s"
+    ],
+    "solution": "245 - 78 - 54"
+  },
+  {
+    "id": "H72",
+    "difficulty": "hard",
+    "text": "Maya wants to collect 300 shiny stickers. She has 128 stickers now and earns 85 more at school. How many more stickers does she need to reach her goal?",
+    "answer": 87,
+    "operation": [
+      "s",
+      "s"
+    ],
+    "solution": "300 - 128 - 85"
+  },
+  {
+    "id": "H73",
+    "difficulty": "hard",
+    "text": "A baker makes 164 blueberry muffins in the morning and 148 chocolate muffins in the afternoon. By closing time, 219 muffins are sold. How many muffins are left?",
+    "answer": 93,
+    "operation": [
+      "a",
+      "s"
+    ],
+    "solution": "164 + 148 - 219"
+  },
+  {
+    "id": "H74",
+    "difficulty": "hard",
+    "text": "A space probe travels 315 miles on Monday and 289 miles on Tuesday. How many more miles did it travel in total than a smaller rover that traveled 450 miles?",
+    "answer": 154,
+    "operation": [
+      "a",
+      "s"
+    ],
+    "solution": "315 + 289 - 450"
+  },
+  {
+    "id": "H75",
+    "difficulty": "hard",
+    "text": "A giant LEGO set has 520 pieces. Leo builds the spaceship using 276 pieces and the launchpad using 138 pieces. How many pieces are still in the box?",
+    "answer": 106,
+    "operation": [
+      "s",
+      "s"
+    ],
+    "solution": "520 - 276 - 138"
+  },
+  {
+    "id": "H76",
+    "difficulty": "hard",
+    "text": "At the zoo, 185 visitors see the pandas in the morning and 247 visitors see them in the afternoon. If 96 of those visitors also saw the penguins, how many total visitors saw the pandas?",
+    "answer": 432,
+    "operation": [
+      "a"
+    ],
+    "solution": "185 + 247"
+  },
+  {
+    "id": "H77",
+    "difficulty": "hard",
+    "text": "A school carnival sells 136 cotton candies, 219 bags of popcorn, and 175 snow cones. How many treats were sold altogether?",
+    "answer": 530,
+    "operation": [
+      "a",
+      "a"
+    ],
+    "solution": "136 + 219 + 175"
+  },
+  {
+    "id": "H78",
+    "difficulty": "hard",
+    "text": "An arcade player starts with 410 tickets. She spends 165 tickets on a plush bear and 148 tickets on a puzzle. How many tickets does she have left?",
+    "answer": 97,
+    "operation": [
+      "s",
+      "s"
+    ],
+    "solution": "410 - 165 - 148"
+  },
+  {
+    "id": "H79",
+    "difficulty": "hard",
+    "text": "A soccer stadium has 600 seats. 238 fans arrive early and 195 more arrive just before kickoff. How many seats are still empty?",
+    "answer": 167,
+    "operation": [
+      "s",
+      "s"
+    ],
+    "solution": "600 - 238 - 195"
+  },
+  {
+    "id": "H80",
+    "difficulty": "hard",
+    "text": "A farmer picks 274 apples from the north orchard and 189 apples from the south orchard. He donates 156 apples to the local school. How many apples does he keep?",
+    "answer": 307,
+    "operation": [
+      "a",
+      "s"
+    ],
+    "solution": "274 + 189 - 156"
+  },
+  {
+    "id": "H81",
+    "difficulty": "hard",
+    "text": "Noah has 192 trading cards. His sister gives him 68 cards, and he trades away 49 cards to his friend. How many trading cards does Noah have now?",
+    "answer": 211,
+    "operation": [
+      "a",
+      "s"
+    ],
+    "solution": "192 + 68 - 49"
+  },
+  {
+    "id": "H82",
+    "difficulty": "hard",
+    "text": "A train carries 342 passengers out of the station. At the first stop, 127 passengers get off and 89 new passengers get on. How many passengers are on the train now?",
+    "answer": 304,
+    "operation": [
+      "s",
+      "a"
+    ],
+    "solution": "342 - 127 + 89"
+  },
+  {
+    "id": "H83",
+    "difficulty": "hard",
+    "text": "A 9-year-old swimmer aims to swim 250 laps this summer. She swims 114 laps in June and 98 laps in July. How many more laps does she need to swim in August?",
+    "answer": 38,
+    "operation": [
+      "s",
+      "s"
+    ],
+    "solution": "250 - 114 - 98"
+  },
+  {
+    "id": "H84",
+    "difficulty": "hard",
+    "text": "A comic book shop has 435 comics on display. It sells 168 comics on Saturday and receives a new shipment of 125 comics on Sunday. How many comics are in the shop now?",
+    "answer": 392,
+    "operation": [
+      "s",
+      "a"
+    ],
+    "solution": "435 - 168 + 125"
+  },
+  {
+    "id": "H85",
+    "difficulty": "hard",
+    "text": "Three classes collect cans for a food drive. Room A collects 147 cans, Room B collects 168 cans, and Room C collects 195 cans. How many cans did they collect in all?",
+    "answer": 510,
+    "operation": [
+      "a",
+      "a"
+    ],
+    "solution": "147 + 168 + 195"
+  },
+  {
+    "id": "H86",
+    "difficulty": "hard",
+    "text": "A video game hero has 500 health points. A dragon takes away 186 points, and a goblin takes away 97 points. How many health points does the hero have left?",
+    "answer": 217,
+    "operation": [
+      "s",
+      "s"
+    ],
+    "solution": "500 - 186 - 97"
+  },
+  {
+    "id": "H87",
+    "difficulty": "hard",
+    "text": "A wildlife rescue cares for 216 birds. They move 74 birds to a larger outdoor aviary inside the same rescue and take in 48 newly rescued birds. How many birds are at the rescue now?",
+    "answer": 264,
+    "operation": [
+      "a"
+    ],
+    "solution": "216 + 48"
+  },
+  {
+    "id": "H88",
+    "difficulty": "hard",
+    "text": "Emma scores 265 points in round one of a trivia game and 198 points in round two. Her brother Liam scores 349 points total. How many more points did Emma score than Liam?",
+    "answer": 114,
+    "operation": [
+      "a",
+      "s"
+    ],
+    "solution": "265 + 198 - 349"
+  },
+  {
+    "id": "H89",
+    "difficulty": "hard",
+    "text": "A toy factory makes 750 plush dinosaurs. Workers pack 285 into blue boxes and 318 into green boxes. How many plush dinosaurs are still waiting to be packed?",
+    "answer": 147,
+    "operation": [
+      "s",
+      "s"
+    ],
+    "solution": "750 - 285 - 318"
+  },
+  {
+    "id": "H90",
+    "difficulty": "hard",
+    "text": "A treehouse club has 175 wooden planks. They buy 145 more planks and use 236 planks to build the walls. How many planks are left over?",
+    "answer": 84,
+    "operation": [
+      "a",
+      "s"
+    ],
+    "solution": "175 + 145 - 236"
+  },
+  {
+    "id": "H91",
+    "difficulty": "hard",
+    "text": "A bakery starts the day with 320 cupcakes. They sell 154 vanilla cupcakes and 98 strawberry cupcakes. How many cupcakes remain?",
+    "answer": 68,
+    "operation": [
+      "s",
+      "s"
+    ],
+    "solution": "320 - 154 - 98"
+  },
+  {
+    "id": "H92",
+    "difficulty": "hard",
+    "text": "A museum has 412 fossils in its dinosaur hall. It lends 135 fossils to another museum and acquires 88 new fossils. How many fossils are in the hall now?",
+    "answer": 365,
+    "operation": [
+      "s",
+      "a"
+    ],
+    "solution": "412 - 135 + 88"
+  },
+  {
+    "id": "H93",
+    "difficulty": "hard",
+    "text": "A kite festival flies 188 red kites, 214 blue kites, and 169 yellow kites. How many kites are flying in the sky altogether?",
+    "answer": 571,
+    "operation": [
+      "a",
+      "a"
+    ],
+    "solution": "188 + 214 + 169"
+  },
+  {
+    "id": "H94",
+    "difficulty": "hard",
+    "text": "A book has 384 pages. Owen reads 129 pages on Saturday and 146 pages on Sunday. How many pages does he still have left to read?",
+    "answer": 109,
+    "operation": [
+      "s",
+      "s"
+    ],
+    "solution": "384 - 129 - 146"
+  },
+  {
+    "id": "H95",
+    "difficulty": "hard",
+    "text": "A gardener plants 275 tulip bulbs and 185 daffodil bulbs. Squirrels dig up 64 bulbs overnight. How many bulbs are still planted in the garden?",
+    "answer": 396,
+    "operation": [
+      "a",
+      "s"
+    ],
+    "solution": "275 + 185 - 64"
+  },
+  {
+    "id": "H96",
+    "difficulty": "hard",
+    "text": "A puppy shelter has 124 bags of dog food. Volunteers donate 86 bags on Monday and 55 bags on Tuesday. During the week, the dogs eat 97 bags. How many bags are left?",
+    "answer": 168,
+    "operation": [
+      "a",
+      "a",
+      "s"
+    ],
+    "solution": "124 + 86 + 55 - 97"
+  },
+  {
+    "id": "H97",
+    "difficulty": "hard",
+    "text": "A space station tracks 320 satellites. 75 move out of range, 48 new ones enter view, and then 62 more move out of range. How many satellites is the station tracking now?",
+    "answer": 231,
+    "operation": [
+      "s",
+      "a",
+      "s"
+    ],
+    "solution": "320 - 75 + 48 - 62"
+  },
+  {
+    "id": "H98",
+    "difficulty": "hard",
+    "text": "Four fourth-grade classes collect bottle caps for an art mural. They collect 115, 142, 98, and 136 bottle caps. How many bottle caps do they have in total?",
+    "answer": 491,
+    "operation": [
+      "a",
+      "a",
+      "a"
+    ],
+    "solution": "115 + 142 + 98 + 136"
+  },
+  {
+    "id": "H99",
+    "difficulty": "hard",
+    "text": "A puzzle has 650 pieces. Ava connects 145 pieces on Friday, 178 pieces on Saturday, and 139 pieces on Sunday. How many pieces are still unconnected?",
+    "answer": 188,
+    "operation": [
+      "s",
+      "s",
+      "s"
+    ],
+    "solution": "650 - 145 - 178 - 139"
+  },
+  {
+    "id": "H100",
+    "difficulty": "hard",
+    "text": "A basketball tournament has 240 water bottles. Players drink 68 bottles in the first game, 74 in the second game, and the coach brings 50 fresh bottles. How many bottles are there now?",
+    "answer": 148,
+    "operation": [
+      "s",
+      "s",
+      "a"
+    ],
+    "solution": "240 - 68 - 74 + 50"
+  },
+  {
+    "id": "H101",
+    "difficulty": "hard",
+    "text": "A movie theater sells 135 tickets for the noon show, 189 for the afternoon show, and 214 for the evening show. If 46 people return their tickets for a refund, how many tickets stay sold?",
+    "answer": 492,
+    "operation": [
+      "a",
+      "a",
+      "s"
+    ],
+    "solution": "135 + 189 + 214 - 46"
+  },
+  {
+    "id": "H102",
+    "difficulty": "hard",
+    "text": "A pet store has 180 goldfish. They sell 47 in the morning, receive 65 new goldfish at noon, and sell 58 more in the afternoon. How many goldfish are in the store at closing?",
+    "answer": 140,
+    "operation": [
+      "s",
+      "a",
+      "s"
+    ],
+    "solution": "180 - 47 + 65 - 58"
+  },
+  {
+    "id": "H103",
+    "difficulty": "hard",
+    "text": "A robotics team wants to raise 800 dollars for new parts. They earn 215 dollars from a bake sale, 185 dollars from a car wash, and 240 dollars from a raffle. How many more dollars do they need?",
+    "answer": 160,
+    "operation": [
+      "s",
+      "s",
+      "s"
+    ],
+    "solution": "800 - 215 - 185 - 240"
+  },
+  {
+    "id": "H104",
+    "difficulty": "hard",
+    "text": "A boy collects 145 seashells in July and 168 seashells in August. He gives 74 to his cousin and drops 29 on the beach. How many seashells does he bring home?",
+    "answer": 210,
+    "operation": [
+      "a",
+      "s",
+      "s"
+    ],
+    "solution": "145 + 168 - 74 - 29"
+  },
+  {
+    "id": "H105",
+    "difficulty": "hard",
+    "text": "A pumpkin patch starts with 450 pumpkins. Families pick 128 on Saturday morning and 164 on Saturday afternoon. Overnight, the farmer brings out 95 fresh pumpkins. How many pumpkins are in the patch on Sunday?",
+    "answer": 253,
+    "operation": [
+      "s",
+      "s",
+      "a"
+    ],
+    "solution": "450 - 128 - 164 + 95"
+  },
+  {
+    "id": "H106",
+    "difficulty": "hard",
+    "text": "A school bus starts with 18 students. At the first stop, 14 get on. At the second stop, 19 get on and 7 get off. How many students are on the bus now?",
+    "answer": 44,
+    "operation": [
+      "a",
+      "a",
+      "s"
+    ],
+    "solution": "18 + 14 + 19 - 7"
+  },
+  {
+    "id": "H107",
+    "difficulty": "hard",
+    "text": "A craft store has 360 sheets of colored paper. An art teacher buys 115 red sheets, 88 blue sheets, and 79 yellow sheets. How many sheets remain at the store?",
+    "answer": 78,
+    "operation": [
+      "s",
+      "s",
+      "s"
+    ],
+    "solution": "360 - 115 - 88 - 79"
+  },
+  {
+    "id": "H108",
+    "difficulty": "hard",
+    "text": "Team Tigers scores 84 points in their first game and 97 points in their second game. Team Bears scores 76 points in their first game and 88 points in their second game. How many more total points did Team Tigers score than Team Bears?",
+    "answer": 17,
+    "operation": [
+      "a",
+      "s",
+      "s"
+    ],
+    "solution": "84 + 97 - 76 - 88"
+  },
+  {
+    "id": "H109",
+    "difficulty": "hard",
+    "text": "A holiday light display uses 265 white bulbs, 184 red bulbs, and 159 green bulbs. If 42 bulbs burn out, how many bulbs are still glowing?",
+    "answer": 566,
+    "operation": [
+      "a",
+      "a",
+      "s"
+    ],
+    "solution": "265 + 184 + 159 - 42"
+  },
+  {
+    "id": "H110",
+    "difficulty": "hard",
+    "text": "A birdwatcher counts 132 robins, 89 blue jays, 64 cardinals, and 47 woodpeckers during a nature walk. How many birds did she count in all?",
+    "answer": 332,
+    "operation": [
+      "a",
+      "a",
+      "a"
+    ],
+    "solution": "132 + 89 + 64 + 47"
+  },
+  {
+    "id": "H111",
+    "difficulty": "hard",
+    "text": "A skateboard park counts 215 visitors on Saturday. 68 leave for lunch, 94 new skaters arrive, and 57 leave before dinner. How many skaters are at the park at dinner time?",
+    "answer": 184,
+    "operation": [
+      "s",
+      "a",
+      "s"
+    ],
+    "solution": "215 - 68 + 94 - 57"
+  },
+  {
+    "id": "H112",
+    "difficulty": "hard",
+    "text": "A comic collector has 280 comics. He buys 45 at a garage sale, gives 62 to his little brother, and buys 38 more online. How many comics does he own now?",
+    "answer": 301,
+    "operation": [
+      "a",
+      "s",
+      "a"
+    ],
+    "solution": "280 + 45 - 62 + 38"
+  },
+  {
+    "id": "H113",
+    "difficulty": "hard",
+    "text": "A carnival game starts with 500 rubber ducks. 134 ducks are won in the morning, 158 in the afternoon, and 119 in the evening. How many rubber ducks are left?",
+    "answer": 89,
+    "operation": [
+      "s",
+      "s",
+      "s"
+    ],
+    "solution": "500 - 134 - 158 - 119"
+  },
+  {
+    "id": "H114",
+    "difficulty": "hard",
+    "text": "A bakery makes 190 glazed donuts and 145 chocolate donuts. Customers buy 128 donuts in the morning and 116 donuts at lunch. How many donuts are left?",
+    "answer": 91,
+    "operation": [
+      "a",
+      "s",
+      "s"
+    ],
+    "solution": "190 + 145 - 128 - 116"
+  },
+  {
+    "id": "H115",
+    "difficulty": "hard",
+    "text": "A marine biologist spots 76 dolphins on Monday, 94 on Tuesday, 88 on Wednesday, and 105 on Thursday. How many dolphin sightings did she record over the four days?",
+    "answer": 363,
+    "operation": [
+      "a",
+      "a",
+      "a"
+    ],
+    "solution": "76 + 94 + 88 + 105"
+  },
+  {
+    "id": "H116",
+    "difficulty": "hard",
+    "text": "A kid saves 150 game coins. He earns 85 coins on the first level, spends 110 coins on a new shield, and earns 95 coins on the second level. How many coins does he have now?",
+    "answer": 220,
+    "operation": [
+      "a",
+      "s",
+      "a"
+    ],
+    "solution": "150 + 85 - 110 + 95"
+  },
+  {
+    "id": "H117",
+    "difficulty": "hard",
+    "text": "A flower shop starts with 310 roses. They sell 125 in the morning, receive a delivery of 140 roses, and sell 168 in the afternoon. How many roses are left?",
+    "answer": 157,
+    "operation": [
+      "s",
+      "a",
+      "s"
+    ],
+    "solution": "310 - 125 + 140 - 168"
+  },
+  {
+    "id": "H118",
+    "difficulty": "hard",
+    "text": "A hiker plans a 500-mile trail. She hikes 142 miles in week one, 138 miles in week two, and 127 miles in week three. How many miles are left to finish the trail?",
+    "answer": 93,
+    "operation": [
+      "s",
+      "s",
+      "s"
+    ],
+    "solution": "500 - 142 - 138 - 127"
+  },
+  {
+    "id": "H119",
+    "difficulty": "hard",
+    "text": "A toy store has 165 board games and 148 card games. They sell 89 games on Friday and 76 games on Saturday. How many games are still in stock?",
+    "answer": 148,
+    "operation": [
+      "a",
+      "s",
+      "s"
+    ],
+    "solution": "165 + 148 - 89 - 76"
+  },
+  {
+    "id": "H120",
+    "difficulty": "hard",
+    "text": "A 7-year-old boy has 135 marbles. He wins 48 marbles on Monday, loses 39 on Tuesday, and wins 64 on Wednesday. How many marbles does he have now?",
+    "answer": 208,
+    "operation": [
+      "a",
+      "s",
+      "a"
+    ],
+    "solution": "135 + 48 - 39 + 64"
+  },
+  {
+    "id": "H121",
+    "difficulty": "hard",
+    "text": "A music hall has 720 seats. 215 people sit in the front section, 198 sit in the middle, and 174 sit in the balcony. How many seats are empty?",
+    "answer": 133,
+    "operation": [
+      "s",
+      "s",
+      "s"
+    ],
+    "solution": "720 - 215 - 198 - 174"
+  },
+  {
+    "id": "H122",
+    "difficulty": "hard",
+    "text": "A squirrel buries 118 acorns in September and 146 acorns in October. It eats 65 acorns in November and 78 acorns in December. How many acorns are still buried?",
+    "answer": 121,
+    "operation": [
+      "a",
+      "s",
+      "s"
+    ],
+    "solution": "118 + 146 - 65 - 78"
+  },
+  {
+    "id": "H123",
+    "difficulty": "hard",
+    "text": "A school library has 485 science books. Students check out 129 books, return 74 books, and then check out 96 more books. How many science books are on the shelves now?",
+    "answer": 334,
+    "operation": [
+      "s",
+      "a",
+      "s"
+    ],
+    "solution": "485 - 129 + 74 - 96"
+  },
+  {
+    "id": "H124",
+    "difficulty": "hard",
+    "text": "Four friends combine their LEGO bricks to build a giant city. Mia brings 215 bricks, Noah brings 188, Zoe brings 164, and Leo brings 195. How many bricks do they have altogether?",
+    "answer": 762,
+    "operation": [
+      "a",
+      "a",
+      "a"
+    ],
+    "solution": "215 + 188 + 164 + 195"
+  },
+  {
+    "id": "H125",
+    "difficulty": "hard",
+    "text": "A farmer brings 420 ears of corn to the market. He sells 135 in the first hour, 118 in the second hour, and 94 in the third hour. How many ears of corn are unsold?",
+    "answer": 73,
+    "operation": [
+      "s",
+      "s",
+      "s"
+    ],
+    "solution": "420 - 135 - 118 - 94"
+  },
+  {
+    "id": "H126",
+    "difficulty": "hard",
+    "text": "A space rover collects 96 rocks on Crater A and 114 rocks on Crater B. It drops 45 heavy rocks to save power and leaves 38 rocks at base camp. How many rocks is the rover still carrying?",
+    "answer": 127,
+    "operation": [
+      "a",
+      "s",
+      "s"
+    ],
+    "solution": "96 + 114 - 45 - 38"
+  },
+  {
+    "id": "H127",
+    "difficulty": "hard",
+    "text": "A snowcone truck starts with 280 cups. They use 95 cups at the park, restock 120 cups, and use 146 cups at the beach. How many cups do they have left?",
+    "answer": 159,
+    "operation": [
+      "s",
+      "a",
+      "s"
+    ],
+    "solution": "280 - 95 + 120 - 146"
+  },
+  {
+    "id": "H128",
+    "difficulty": "hard",
+    "text": "A baseball player practices hitting. He hits 125 balls on Monday, misses 34, hits 148 balls on Tuesday, and hits 112 balls on Wednesday. How many total hits did he make?",
+    "answer": 385,
+    "operation": [
+      "a",
+      "a"
+    ],
+    "solution": "125 + 148 + 112"
+  },
+  {
+    "id": "H129",
+    "difficulty": "hard",
+    "text": "An aquarium has 230 tropical fish. They add 75 clownfish, move 68 fish to a new tank in another city, and add 49 angelfish. How many tropical fish are in the aquarium now?",
+    "answer": 286,
+    "operation": [
+      "a",
+      "s",
+      "a"
+    ],
+    "solution": "230 + 75 - 68 + 49"
+  },
+  {
+    "id": "H130",
+    "difficulty": "hard",
+    "text": "A scout troop wants to sell 600 boxes of cookies. They sell 175 boxes on Friday, 218 boxes on Saturday, and 139 boxes on Sunday. How many more boxes do they need to sell?",
+    "answer": 68,
+    "operation": [
+      "s",
+      "s",
+      "s"
+    ],
+    "solution": "600 - 175 - 218 - 139"
+  },
+  {
+    "id": "H131",
+    "difficulty": "hard",
+    "text": "A parking garage has 340 cars. 112 cars leave in the morning, 85 arrive at noon, and 96 leave in the afternoon. How many cars are parked there now?",
+    "answer": 217,
+    "operation": [
+      "s",
+      "a",
+      "s"
+    ],
+    "solution": "340 - 112 + 85 - 96"
+  },
+  {
+    "id": "H132",
+    "difficulty": "hard",
+    "text": "A sticker album holds 250 stickers. Chloe has 84 animal stickers, 67 space stickers, and 59 dinosaur stickers. How many empty spots are left in her album?",
+    "answer": 40,
+    "operation": [
+      "s",
+      "s",
+      "s"
+    ],
+    "solution": "250 - 84 - 67 - 59"
+  },
+  {
+    "id": "H133",
+    "difficulty": "hard",
+    "text": "A chef prepares 145 beef tacos and 135 chicken tacos for a block party. Guests eat 118 tacos in the first hour and 97 in the second hour. How many tacos remain?",
+    "answer": 65,
+    "operation": [
+      "a",
+      "s",
+      "s"
+    ],
+    "solution": "145 + 135 - 118 - 97"
+  },
+  {
+    "id": "H134",
+    "difficulty": "hard",
+    "text": "A bookstore has 390 mystery books. They sell 114 books, get a box of 85 new mystery books, and sell 128 more. How many mystery books are left?",
+    "answer": 233,
+    "operation": [
+      "s",
+      "a",
+      "s"
+    ],
+    "solution": "390 - 114 + 85 - 128"
+  },
+  {
+    "id": "H135",
+    "difficulty": "hard",
+    "text": "A gardener grows 88 carrots, 115 radishes, 94 beets, and 126 turnips. How many root vegetables did she grow in total?",
+    "answer": 423,
+    "operation": [
+      "a",
+      "a",
+      "a"
+    ],
+    "solution": "88 + 115 + 94 + 126"
+  },
+  {
+    "id": "H136",
+    "difficulty": "hard",
+    "text": "A boy starts a video game with 225 gems. He finds 138 gems in a cave, spends 165 gems on a magic cape, and finds 94 more gems in a chest. How many gems does he have now?",
+    "answer": 292,
+    "operation": [
+      "a",
+      "s",
+      "a"
+    ],
+    "solution": "225 + 138 - 165 + 94"
+  },
+  {
+    "id": "H137",
+    "difficulty": "hard",
+    "text": "A theater sells 195 adult tickets and 245 kid tickets. Before the show, 38 adults and 27 kids cancel their tickets. How many people attend the show?",
+    "answer": 375,
+    "operation": [
+      "a",
+      "s",
+      "s"
+    ],
+    "solution": "195 + 245 - 38 - 27"
+  },
+  {
+    "id": "H138",
+    "difficulty": "hard",
+    "text": "A train starts with 275 passengers. At Station A, 89 get off and 64 get on. At Station B, 78 get off. How many passengers are still on the train?",
+    "answer": 172,
+    "operation": [
+      "s",
+      "a",
+      "s"
+    ],
+    "solution": "275 - 89 + 64 - 78"
+  },
+  {
+    "id": "H139",
+    "difficulty": "hard",
+    "text": "A recycling club collects 186 cans in week one and 214 cans in week two. Their rival club collects 149 cans in week one and 168 cans in week two. How many more cans did the first club collect?",
+    "answer": 83,
+    "operation": [
+      "a",
+      "s",
+      "s"
+    ],
+    "solution": "186 + 214 - 149 - 168"
+  },
+  {
+    "id": "H140",
+    "difficulty": "hard",
+    "text": "A toy shop starts with 315 action figures. They sell 128 on Monday, sell 94 on Tuesday, and receive 110 new figures on Wednesday. How many action figures are in the shop now?",
+    "answer": 203,
+    "operation": [
+      "s",
+      "s",
+      "a"
+    ],
+    "solution": "315 - 128 - 94 + 110"
+  },
+  {
+    "id": "H141",
+    "difficulty": "hard",
+    "text": "A library tracks visitors for five days: 112 on Monday, 135 on Tuesday, 98 on Wednesday, 146 on Thursday, and 189 on Friday. How many people visited the library all week?",
+    "answer": 680,
+    "operation": [
+      "a",
+      "a",
+      "a",
+      "a"
+    ],
+    "solution": "112 + 135 + 98 + 146 + 189"
+  },
+  {
+    "id": "H142",
+    "difficulty": "hard",
+    "text": "A school starts the year with 950 pencils. Teachers hand out 185 in September, 210 in October, 164 in November, and 195 in December. How many pencils are left?",
+    "answer": 196,
+    "operation": [
+      "s",
+      "s",
+      "s",
+      "s"
+    ],
+    "solution": "950 - 185 - 210 - 164 - 195"
+  },
+  {
+    "id": "H143",
+    "difficulty": "hard",
+    "text": "A zoo has 145 birds. 38 fly south for winter, 52 new birds arrive, 29 are sent to a partner zoo, and 44 baby birds hatch. How many birds are at the zoo now?",
+    "answer": 174,
+    "operation": [
+      "s",
+      "a",
+      "s",
+      "a"
+    ],
+    "solution": "145 - 38 + 52 - 29 + 44"
+  },
+  {
+    "id": "H144",
+    "difficulty": "hard",
+    "text": "A gamer earns 120 points in round one, 145 in round two, and 180 in round three. She loses 75 points to traps and 68 points to a boss. What is her final score?",
+    "answer": 302,
+    "operation": [
+      "a",
+      "a",
+      "s",
+      "s"
+    ],
+    "solution": "120 + 145 + 180 - 75 - 68"
+  },
+  {
+    "id": "H145",
+    "difficulty": "hard",
+    "text": "A baker makes 260 cookies. She sells 85 in the morning, bakes 115 more at noon, sells 134 in the afternoon, and gives 28 to her neighbors. How many cookies are left?",
+    "answer": 128,
+    "operation": [
+      "s",
+      "a",
+      "s",
+      "s"
+    ],
+    "solution": "260 - 85 + 115 - 134 - 28"
+  },
+  {
+    "id": "H146",
+    "difficulty": "hard",
+    "text": "A giant LEGO kit has 900 bricks. Sam uses 175 for the base, 218 for the walls, 164 for the roof, and 149 for the tower. How many extra bricks remain?",
+    "answer": 194,
+    "operation": [
+      "s",
+      "s",
+      "s",
+      "s"
+    ],
+    "solution": "900 - 175 - 218 - 164 - 149"
+  },
+  {
+    "id": "H147",
+    "difficulty": "hard",
+    "text": "A farm picks 135 apples on Monday, 168 on Tuesday, and 142 on Wednesday. They sell 195 at the stand and use 86 to bake pies. How many apples are left?",
+    "answer": 164,
+    "operation": [
+      "a",
+      "a",
+      "s",
+      "s"
+    ],
+    "solution": "135 + 168 + 142 - 195 - 86"
+  },
+  {
+    "id": "H148",
+    "difficulty": "hard",
+    "text": "A subway train begins with 240 riders. At the first stop, 65 get off and 88 get on. At the second stop, 94 get off and 72 get on. How many riders are on the train now?",
+    "answer": 241,
+    "operation": [
+      "s",
+      "a",
+      "s",
+      "a"
+    ],
+    "solution": "240 - 65 + 88 - 94 + 72"
+  },
+  {
+    "id": "H149",
+    "difficulty": "hard",
+    "text": "Five classes raise money for new playground balls. They raise 78, 95, 114, 86, and 127 dollars. How many dollars did they raise altogether?",
+    "answer": 500,
+    "operation": [
+      "a",
+      "a",
+      "a",
+      "a"
+    ],
+    "solution": "78 + 95 + 114 + 86 + 127"
+  },
+  {
+    "id": "H150",
+    "difficulty": "hard",
+    "text": "A comic store starts with 420 comics. On Friday they sell 115, on Saturday they sell 148, on Sunday they buy 130 back from collectors, and on Monday they sell 96. How many comics are left?",
+    "answer": 191,
+    "operation": [
+      "s",
+      "s",
+      "a",
+      "s"
+    ],
+    "solution": "420 - 115 - 148 + 130 - 96"
+  },
+  {
+    "id": "H151",
+    "difficulty": "hard",
+    "text": "A child wants to read 850 pages in a month. She reads 165 pages in week one, 192 in week two, 178 in week three, and 189 in week four. How many more pages does she need to reach her goal?",
+    "answer": 126,
+    "operation": [
+      "s",
+      "s",
+      "s",
+      "s"
+    ],
+    "solution": "850 - 165 - 192 - 178 - 189"
+  },
+  {
+    "id": "H152",
+    "difficulty": "hard",
+    "text": "A holiday parade starts with 310 balloons. 64 float away, 85 new balloons are tied on, 79 pop in the wind, and 48 more are added at the end. How many balloons finish the parade?",
+    "answer": 300,
+    "operation": [
+      "s",
+      "a",
+      "s",
+      "a"
+    ],
+    "solution": "310 - 64 + 85 - 79 + 48"
+  },
+  {
+    "id": "H153",
+    "difficulty": "hard",
+    "text": "A bookstore receives 140 fantasy books, 125 science books, and 115 history books. During a big sale, customers buy 138 books on Saturday and 129 books on Sunday. How many new books remain?",
+    "answer": 113,
+    "operation": [
+      "a",
+      "a",
+      "s",
+      "s"
+    ],
+    "solution": "140 + 125 + 115 - 138 - 129"
+  },
+  {
+    "id": "H154",
+    "difficulty": "hard",
+    "text": "A space mission launches with 600 fuel cells. The rocket uses 145 during liftoff, 128 in orbit, 116 for landing, and 95 for the return trip. How many fuel cells are left?",
+    "answer": 116,
+    "operation": [
+      "s",
+      "s",
+      "s",
+      "s"
+    ],
+    "solution": "600 - 145 - 128 - 116 - 95"
+  },
+  {
+    "id": "H155",
+    "difficulty": "hard",
+    "text": "A sports shop has 180 soccer balls. They sell 64, receive 95 more, sell 78, and then receive 45 more. How many soccer balls are in the shop now?",
+    "answer": 178,
+    "operation": [
+      "s",
+      "a",
+      "s",
+      "a"
+    ],
+    "solution": "180 - 64 + 95 - 78 + 45"
+  },
+  {
+    "id": "H156",
+    "difficulty": "hard",
+    "text": "A museum welcomes 128 visitors in the first hour, 164 in the second hour, 195 in the third hour, 142 in the fourth hour, and 176 in the fifth hour. How many visitors arrived in those five hours?",
+    "answer": 805,
+    "operation": [
+      "a",
+      "a",
+      "a",
+      "a"
+    ],
+    "solution": "128 + 164 + 195 + 142 + 176"
+  },
+  {
+    "id": "H157",
+    "difficulty": "hard",
+    "text": "A pumpkin patch has 520 pumpkins. Families pick 146 on Saturday, 168 on Sunday, the farmer adds 110 fresh pumpkins on Monday, and a school group picks 135 on Tuesday. How many pumpkins remain?",
+    "answer": 181,
+    "operation": [
+      "s",
+      "s",
+      "a",
+      "s"
+    ],
+    "solution": "520 - 146 - 168 + 110 - 135"
+  },
+  {
+    "id": "H158",
+    "difficulty": "hard",
+    "text": "A kid collects 95 baseball cards, 84 basketball cards, and 76 football cards. He gives 58 cards to his friend and loses 29 cards. How many sports cards does he still have?",
+    "answer": 168,
+    "operation": [
+      "a",
+      "a",
+      "s",
+      "s"
+    ],
+    "solution": "95 + 84 + 76 - 58 - 29"
+  },
+  {
+    "id": "H159",
+    "difficulty": "hard",
+    "text": "An arcade machine starts with 450 tokens inside. Players put in 135 tokens, win out 88 tokens, put in 162 tokens, and win out 74 tokens. How many tokens are inside the machine now?",
+    "answer": 585,
+    "operation": [
+      "a",
+      "s",
+      "a",
+      "s"
+    ],
+    "solution": "450 + 135 - 88 + 162 - 74"
+  },
+  {
+    "id": "H160",
+    "difficulty": "hard",
+    "text": "A squirrel gathers 85 acorns on Monday, 92 on Tuesday, 78 on Wednesday, 104 on Thursday, and 66 on Friday. How many acorns did it gather all week?",
+    "answer": 425,
+    "operation": [
+      "a",
+      "a",
+      "a",
+      "a"
+    ],
+    "solution": "85 + 92 + 78 + 104 + 66"
+  },
+  {
+    "id": "H161",
+    "difficulty": "hard",
+    "text": "A toy warehouse has 800 stuffed bears. It ships 195 to Store A, 214 to Store B, 168 to Store C, and 137 to Store D. How many stuffed bears remain in the warehouse?",
+    "answer": 86,
+    "operation": [
+      "s",
+      "s",
+      "s",
+      "s"
+    ],
+    "solution": "800 - 195 - 214 - 168 - 137"
+  },
+  {
+    "id": "H162",
+    "difficulty": "hard",
+    "text": "A bakery starts with 210 bagels. They bake 125 more, sell 168 in the morning, bake 95 more at lunch, and sell 142 in the afternoon. How many bagels are left?",
+    "answer": 120,
+    "operation": [
+      "a",
+      "s",
+      "a",
+      "s"
+    ],
+    "solution": "210 + 125 - 168 + 95 - 142"
+  },
+  {
+    "id": "H163",
+    "difficulty": "hard",
+    "text": "An 8-year-old girl builds a bead bracelet chain. She has 140 red beads, 125 blue beads, and 115 green beads. She uses 168 beads for necklaces and 94 beads for bracelets. How many beads are left?",
+    "answer": 118,
+    "operation": [
+      "a",
+      "a",
+      "s",
+      "s"
+    ],
+    "solution": "140 + 125 + 115 - 168 - 94"
+  },
+  {
+    "id": "H164",
+    "difficulty": "hard",
+    "text": "A ferry starts with 315 passengers. At the first island, 98 get off and 74 get on. At the second island, 112 get off and 86 get on. How many passengers are on the ferry now?",
+    "answer": 265,
+    "operation": [
+      "s",
+      "a",
+      "s",
+      "a"
+    ],
+    "solution": "315 - 98 + 74 - 112 + 86"
+  },
+  {
+    "id": "H165",
+    "difficulty": "hard",
+    "text": "A school art room has 500 markers. Students use up 112 in fall, 126 in winter, and 109 in spring. The teacher buys 85 new markers for summer camp. How many working markers are there now?",
+    "answer": 238,
+    "operation": [
+      "s",
+      "s",
+      "s",
+      "a"
+    ],
+    "solution": "500 - 112 - 126 - 109 + 85"
+  },
+  {
+    "id": "H166",
+    "difficulty": "hard",
+    "text": "A farmer collects 114 eggs on Monday, 128 on Tuesday, 119 on Wednesday, 136 on Thursday, and 123 on Friday. How many eggs did the farmer collect in five days?",
+    "answer": 620,
+    "operation": [
+      "a",
+      "a",
+      "a",
+      "a"
+    ],
+    "solution": "114 + 128 + 119 + 136 + 123"
+  },
+  {
+    "id": "H167",
+    "difficulty": "hard",
+    "text": "A video game guild has 360 gold coins. They earn 145 from a quest, spend 188 on a ship, earn 124 from treasure, and spend 155 on supplies. How many gold coins are left?",
+    "answer": 286,
+    "operation": [
+      "a",
+      "s",
+      "a",
+      "s"
+    ],
+    "solution": "360 + 145 - 188 + 124 - 155"
+  },
+  {
+    "id": "H168",
+    "difficulty": "hard",
+    "text": "A candy shop has 740 lollipops. They sell 165 cherry, 184 grape, 149 lemon, and 128 orange lollipops. How many lollipops are still in the jar?",
+    "answer": 114,
+    "operation": [
+      "s",
+      "s",
+      "s",
+      "s"
+    ],
+    "solution": "740 - 165 - 184 - 149 - 128"
+  },
+  {
+    "id": "H169",
+    "difficulty": "hard",
+    "text": "A park ranger counts 165 deer in the valley. 48 wander into the hills, 62 new deer walk in, 39 wander away, and 27 return at sunset. How many deer are in the valley at sunset?",
+    "answer": 167,
+    "operation": [
+      "s",
+      "a",
+      "s",
+      "a"
+    ],
+    "solution": "165 - 48 + 62 - 39 + 27"
+  },
+  {
+    "id": "H170",
+    "difficulty": "hard",
+    "text": "A summer camp starts with 480 s'mores kits. Campers use 115 on night one, 128 on night two, the camp director buys 90 more kits, and campers use 134 on night three. How many kits remain?",
+    "answer": 193,
+    "operation": [
+      "s",
+      "s",
+      "a",
+      "s"
+    ],
+    "solution": "480 - 115 - 128 + 90 - 134"
   }
 ]
