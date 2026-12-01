@@ -417,11 +417,11 @@
     "id": "E42",
     "difficulty": "easy",
     "text": "Numberblock Four splits off 1 block. How many blocks remain?",
-    "answer": 5,
+    "answer": 3,
     "operation": [
-      "a"
+      "s"
     ],
-    "solution": "4 + 1"
+    "solution": "4 - 1"
   },
   {
     "id": "E43",
@@ -982,21 +982,21 @@
     "id": "Q53",
     "difficulty": "easy",
     "text": "A student loses 1 of their 7 pens. How many remain?",
-    "answer": -6,
+    "answer": 6,
     "operation": [
       "s"
     ],
-    "solution": "1 - 7"
+    "solution": "7 - 1"
   },
   {
     "id": "Q54",
     "difficulty": "easy",
     "text": "A child finds 6 pens and gives 1 to a friend. How many remain?",
-    "answer": 7,
+    "answer": 5,
     "operation": [
-      "a"
+      "s"
     ],
-    "solution": "6 + 1"
+    "solution": "6 - 1"
   },
   {
     "id": "Q55",
@@ -1386,11 +1386,11 @@
     "id": "S18",
     "difficulty": "easy",
     "text": "Scarlett carried 3 pencils to school and borrowed 2 from her friend. How many pencils does she have now?",
-    "answer": 1,
+    "answer": 5,
     "operation": [
-      "s"
+      "a"
     ],
-    "solution": "3 - 2"
+    "solution": "3 + 2"
   },
   {
     "id": "S19",
@@ -1487,11 +1487,11 @@
     "id": "S28",
     "difficulty": "easy",
     "text": "Aubrey ate 2 strawberries from a bowl that had 7. How many are left?",
-    "answer": 9,
+    "answer": 5,
     "operation": [
-      "a"
+      "s"
     ],
-    "solution": "2 + 7"
+    "solution": "7 - 2"
   },
   {
     "id": "S29",
@@ -1649,11 +1649,11 @@
     "id": "S44",
     "difficulty": "easy",
     "text": "Victoria cut out 6 stars from paper. One fell on the floor. How many are still on her desk?",
-    "answer": 7,
+    "answer": 5,
     "operation": [
-      "a"
+      "s"
     ],
-    "solution": "6 + 1"
+    "solution": "6 - 1"
   },
   {
     "id": "S45",
@@ -2146,11 +2146,11 @@
     "id": "S93",
     "difficulty": "easy",
     "text": "Aaliyah ate 2 pieces of candy from her bag of 6. How many pieces remain?",
-    "answer": 8,
+    "answer": 4,
     "operation": [
-      "a"
+      "s"
     ],
-    "solution": "2 + 6"
+    "solution": "6 - 2"
   },
   {
     "id": "S94",
@@ -2258,41 +2258,45 @@
     "id": "MS4",
     "difficulty": "easy",
     "text": "Ava planted 5 seeds, then planted 2 more. One didn’t grow. How many grew?",
-    "answer": 8,
+    "answer": 6,
     "operation": [
-      "a"
+      "a",
+      "s"
     ],
-    "solution": "5 + 2 + 1"
+    "solution": "5 + 2 - 1"
   },
   {
     "id": "MS5",
     "difficulty": "easy",
     "text": "Mia drew 3 stars, added 3 more, then erased 2. How many stars remain?",
-    "answer": -2,
+    "answer": 4,
     "operation": [
+      "a",
       "s"
     ],
-    "solution": "3 - 3 - 2"
+    "solution": "3 + 3 - 2"
   },
   {
     "id": "MS6",
     "difficulty": "easy",
     "text": "Ethan packed 2 snacks, then added 2 more, but ate 1. How many snacks are left?",
-    "answer": 5,
+    "answer": 3,
     "operation": [
-      "a"
+      "a",
+      "s"
     ],
-    "solution": "2 + 2 + 1"
+    "solution": "2 + 2 - 1"
   },
   {
     "id": "MS7",
     "difficulty": "easy",
     "text": "Sophia had 6 balloons. She gave 2 away and then got 1 more. How many balloons now?",
-    "answer": 3,
+    "answer": 5,
     "operation": [
-      "s"
+      "s",
+      "a"
     ],
-    "solution": "6 - 2 - 1"
+    "solution": "6 - 2 + 1"
   },
   {
     "id": "MS8",
