@@ -58,12 +58,12 @@
     "id": "H6",
     "difficulty": "hard",
     "text": "An astronaut sees 20 stars, then counts 8 more, but 6 are hidden by clouds. How many stars can they still see?",
-    "answer": 6,
+    "answer": 22,
     "operation": [
-      "s",
+      "a",
       "s"
     ],
-    "solution": "20 - 8 - 6"
+    "solution": "20 + 8 - 6"
   },
   {
     "id": "H7",
@@ -113,12 +113,12 @@
     "id": "H11",
     "difficulty": "hard",
     "text": "A soccer team scores 12 goals in practice, then scores 9 more, but 7 are disallowed. How many goals count?",
-    "answer": -4,
+    "answer": 14,
     "operation": [
-      "s",
+      "a",
       "s"
     ],
-    "solution": "12 - 9 - 7"
+    "solution": "12 + 9 - 7"
   },
   {
     "id": "H12",
@@ -156,20 +156,22 @@
     "id": "H15",
     "difficulty": "hard",
     "text": "A swimmer completes 19 laps, rests, then swims 6 more. How many laps total?",
-    "answer": 19,
-    "operation": [],
-    "solution": "19"
+    "answer": 25,
+    "operation": [
+      "a"
+    ],
+    "solution": "19 + 6"
   },
   {
     "id": "H16",
     "difficulty": "hard",
     "text": "A child decorates 21 cookies, eats 5, then decorates 4 more. How many decorated cookies remain?",
-    "answer": 12,
+    "answer": 20,
     "operation": [
       "s",
-      "s"
+      "a"
     ],
-    "solution": "21 - 5 - 4"
+    "solution": "21 - 5 + 4"
   },
   {
     "id": "H17",
@@ -219,12 +221,12 @@
     "id": "H21",
     "difficulty": "hard",
     "text": "A child has 22 toy cars, gives away 8, then receives 6 more. How many cars do they have now?",
-    "answer": 36,
+    "answer": 20,
     "operation": [
-      "a",
+      "s",
       "a"
     ],
-    "solution": "22 + 8 + 6"
+    "solution": "22 - 8 + 6"
   },
   {
     "id": "H22",
@@ -252,11 +254,11 @@
     "id": "H24",
     "difficulty": "hard",
     "text": "A toy store sells 16 dolls, still has 28 left, then gets 9 more. How many dolls are now in the store?",
-    "answer": 53,
+    "answer": 37,
     "operation": [
       "a"
     ],
-    "solution": "44 + 9"
+    "solution": "28 + 9"
   },
   {
     "id": "H25",
@@ -284,45 +286,45 @@
     "id": "H27",
     "difficulty": "hard",
     "text": "A child lines up 14 blue cars, 9 red cars, and gives 6 away. How many cars remain?",
-    "answer": 29,
+    "answer": 17,
     "operation": [
       "a",
-      "a"
+      "s"
     ],
-    "solution": "14 + 9 + 6"
+    "solution": "14 + 9 - 6"
   },
   {
     "id": "H28",
     "difficulty": "hard",
     "text": "A garage has 26 cars, 8 drive away, and 5 arrive. How many cars now?",
-    "answer": 39,
+    "answer": 23,
     "operation": [
-      "a",
+      "s",
       "a"
     ],
-    "solution": "26 + 8 + 5"
+    "solution": "26 - 8 + 5"
   },
   {
     "id": "H29",
     "difficulty": "hard",
     "text": "A boy sees 18 cars on the road, then sees 11 more, but loses sight of 7. How many does he still see?",
-    "answer": 0,
+    "answer": 22,
     "operation": [
-      "s",
+      "a",
       "s"
     ],
-    "solution": "18 - 11 - 7"
+    "solution": "18 + 11 - 7"
   },
   {
     "id": "H30",
     "difficulty": "hard",
     "text": "A race starts with 29 cars. 12 cars run out of fuel but 4 return after refueling. How many cars race now?",
-    "answer": 45,
+    "answer": 21,
     "operation": [
-      "a",
+      "s",
       "a"
     ],
-    "solution": "29 + 12 + 4"
+    "solution": "29 - 12 + 4"
   },
   {
     "id": "H31",
@@ -349,12 +351,12 @@
     "id": "H33",
     "difficulty": "hard",
     "text": "A farmer collects 28 eggs, gives away 9, and finds 7 more in the barn. How many eggs does he have?",
-    "answer": 44,
+    "answer": 26,
     "operation": [
-      "a",
+      "s",
       "a"
     ],
-    "solution": "28 + 9 + 7"
+    "solution": "28 - 9 + 7"
   },
   {
     "id": "H34",
@@ -415,9 +417,12 @@
     "id": "H39",
     "difficulty": "hard",
     "text": "A starship crew counts 12 planets, then sees 14 more, but 9 move out of sight. How many are still visible?",
-    "answer": 12,
-    "operation": [],
-    "solution": "12"
+    "answer": 17,
+    "operation": [
+      "a",
+      "s"
+    ],
+    "solution": "12 + 14 - 9"
   },
   {
     "id": "H40",
@@ -445,12 +450,12 @@
     "id": "H42",
     "difficulty": "hard",
     "text": "A basketball team scores 19 points, then 14 more, but loses 7 points to penalties. How many points count?",
-    "answer": -2,
+    "answer": 26,
     "operation": [
-      "s",
+      "a",
       "s"
     ],
-    "solution": "19 - 14 - 7"
+    "solution": "19 + 14 - 7"
   },
   {
     "id": "H43",
@@ -467,34 +472,34 @@
     "id": "H44",
     "difficulty": "hard",
     "text": "A track meet has 31 runners. 12 finish early and leave, but 8 new runners join. How many runners now?",
-    "answer": 11,
+    "answer": 27,
     "operation": [
       "s",
-      "s"
+      "a"
     ],
-    "solution": "31 - 12 - 8"
+    "solution": "31 - 12 + 8"
   },
   {
     "id": "H45",
     "difficulty": "hard",
-    "text": "A goalie blocks 17 shots, then blocks 9 more, but 6 don\u2019t count. How many blocks count?",
-    "answer": 32,
+    "text": "A goalie blocks 17 shots, then blocks 9 more, but 6 don’t count. How many blocks count?",
+    "answer": 20,
     "operation": [
       "a",
-      "a"
+      "s"
     ],
-    "solution": "17 + 9 + 6"
+    "solution": "17 + 9 - 6"
   },
   {
     "id": "H46",
     "difficulty": "hard",
     "text": "A child makes 18 holiday cards, gives away 7, then makes 6 more. How many cards total?",
-    "answer": 31,
+    "answer": 17,
     "operation": [
-      "a",
+      "s",
       "a"
     ],
-    "solution": "18 + 7 + 6"
+    "solution": "18 - 7 + 6"
   },
   {
     "id": "H47",
@@ -522,12 +527,12 @@
     "id": "H49",
     "difficulty": "hard",
     "text": "A snowman has 23 snowballs. 12 melt, but 7 new ones are added. How many now?",
-    "answer": 4,
+    "answer": 18,
     "operation": [
       "s",
-      "s"
+      "a"
     ],
-    "solution": "23 - 12 - 7"
+    "solution": "23 - 12 + 7"
   },
   {
     "id": "H50",
@@ -566,23 +571,23 @@
     "id": "H53",
     "difficulty": "hard",
     "text": "A set of action figures has 18 heroes and 9 villains. The child loses 6 figures. How many remain?",
-    "answer": 3,
+    "answer": 21,
     "operation": [
-      "s",
+      "a",
       "s"
     ],
-    "solution": "18 - 9 - 6"
+    "solution": "18 + 9 - 6"
   },
   {
     "id": "H54",
     "difficulty": "hard",
     "text": "A toy store stocks 28 items, sells 13, then restocks 9. How many toys now?",
-    "answer": 50,
+    "answer": 24,
     "operation": [
-      "a",
+      "s",
       "a"
     ],
-    "solution": "28 + 13 + 9"
+    "solution": "28 - 13 + 9"
   },
   {
     "id": "H55",
@@ -609,12 +614,12 @@
     "id": "H57",
     "difficulty": "hard",
     "text": "A kid counts 21 cars on the road, then sees 15 more but loses sight of 8. How many does the kid see now?",
-    "answer": -2,
+    "answer": 28,
     "operation": [
-      "s",
+      "a",
       "s"
     ],
-    "solution": "21 - 15 - 8"
+    "solution": "21 + 15 - 8"
   },
   {
     "id": "H58",
@@ -631,12 +636,12 @@
     "id": "H59",
     "difficulty": "hard",
     "text": "A collector has 19 toy cars, buys 14 more, but gives 8 away. How many cars remain?",
-    "answer": 41,
+    "answer": 25,
     "operation": [
       "a",
-      "a"
+      "s"
     ],
-    "solution": "19 + 14 + 8"
+    "solution": "19 + 14 - 8"
   },
   {
     "id": "H60",
@@ -664,23 +669,23 @@
     "id": "H62",
     "difficulty": "hard",
     "text": "A pond has 24 frogs. 9 hop away and 6 new frogs hop in. How many frogs now?",
-    "answer": 9,
+    "answer": 21,
     "operation": [
       "s",
-      "s"
+      "a"
     ],
-    "solution": "24 - 9 - 6"
+    "solution": "24 - 9 + 6"
   },
   {
     "id": "H63",
     "difficulty": "hard",
     "text": "A farm harvests 33 apples. Kids eat 11 and pick 5 more. How many apples remain?",
-    "answer": 17,
+    "answer": 27,
     "operation": [
       "s",
-      "s"
+      "a"
     ],
-    "solution": "33 - 11 - 5"
+    "solution": "33 - 11 + 5"
   },
   {
     "id": "H64",
@@ -708,23 +713,23 @@
     "id": "H66",
     "difficulty": "hard",
     "text": "A spaceship crew counts 22 stars, then 19 more, but clouds hide 14. How many stars can they see?",
-    "answer": -11,
+    "answer": 27,
     "operation": [
-      "s",
+      "a",
       "s"
     ],
-    "solution": "22 - 19 - 14"
+    "solution": "22 + 19 - 14"
   },
   {
     "id": "H67",
     "difficulty": "hard",
     "text": "A comet passes 18 asteroids and then 16 more. 11 drift away. How many remain nearby?",
-    "answer": -9,
+    "answer": 23,
     "operation": [
-      "s",
+      "a",
       "s"
     ],
-    "solution": "18 - 16 - 11"
+    "solution": "18 + 16 - 11"
   },
   {
     "id": "H68",
@@ -752,11 +757,11 @@
     "id": "H70",
     "difficulty": "hard",
     "text": "A rover collects 31 samples, sends 15 to Earth, then collects 8 more. How many samples does it have now?",
-    "answer": 54,
+    "answer": 24,
     "operation": [
-      "a",
+      "s",
       "a"
     ],
-    "solution": "31 + 15 + 8"
+    "solution": "31 - 15 + 8"
   }
 ]
